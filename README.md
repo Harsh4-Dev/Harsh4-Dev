@@ -15,16 +15,16 @@ Data Analytics Intern at **Roche**, working with clinical-trial data. B.Tech Com
 
 ### Tools
 
-![Python](https://img.shields.io/badge/Python-12404f?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-12404f?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-12404f?style=flat-square&logo=huggingface&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-12404f?style=flat-square&logo=vllm&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-12404f?style=flat-square&logo=fastapi&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-12404f?style=flat-square&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-12404f?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-12404f?style=flat-square&logo=react&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-12404f?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-12404f?style=flat-square&logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![vLLM](https://img.shields.io/badge/vLLM-009688?style=flat-square&logo=vllm&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ### Recognition
 
